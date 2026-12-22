@@ -8,6 +8,7 @@ export default function LoginForm() {
 
     const [email, setEmail] = useState<string>("")
     const [pass, setPass] = useState<string>("")
+    const [isSignUp, setIsSignUp] = useState<boolean>(false)
 
     return (
 
@@ -38,16 +39,15 @@ export default function LoginForm() {
             >
                 <Box sx={{ textAlign: "center", mb: 4 }}>
                     <Typography variant="h4" fontWeight={700} color="#321B3F">
-                        Welcome back!
+                        {(isSignUp) ? "Sign-Up to FlowDesk!" : "Welcome back!"}
                     </Typography>
 
                     <Typography color="#713B83" mt={1}>
-                        Sign in to your account
+                        {(isSignUp) ? "Create Account" : "Sign in to your account"}
                     </Typography>
                 </Box>
 
                 <Box sx={{
-                    padding: 2,
                     borderRadius: "10px",
                     backgroundColor: "#FFFFFF",
                     display: "flex",
@@ -111,7 +111,7 @@ export default function LoginForm() {
                         },
                     }}
                 >
-                    Sign In
+                    {(isSignUp) ? "Sign-Up" : "Login"}
                 </Button>
 
                 <Box sx={{ textAlign: "center", mt: 3 }}>
@@ -119,6 +119,7 @@ export default function LoginForm() {
                         Don't have an account?{" "}
                         <Box
                             component="span"
+                            onClick={(e) => setIsSignUp(!isSignUp)}
                             sx={{
                                 color: "#D83C9E",
                                 fontWeight: 600,
