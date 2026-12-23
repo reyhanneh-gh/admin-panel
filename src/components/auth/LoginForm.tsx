@@ -9,6 +9,8 @@ export default function LoginForm() {
     const [email, setEmail] = useState<string>("")
     const [pass, setPass] = useState<string>("")
     const [isSignUp, setIsSignUp] = useState<boolean>(false)
+    const [name, setName] = useState<string>("")
+    const [confirmPass, setConfirmPass] = useState<string>("")
 
     return (
 
@@ -37,12 +39,26 @@ export default function LoginForm() {
                     boxShadow: "0 12px 40px rgba(50, 27, 63, 0.06)",
                 }}
             >
-                <Box sx={{ textAlign: "center", mb: 4 }}>
-                    <Typography variant="h4" fontWeight={700} color="#321B3F">
+                <Box sx={{
+                    textAlign: "center",
+                    mb: 4,
+                    display: "flex",
+                    flexDirection: "column",
+
+                }}>
+                    <Typography variant="h4" sx={{
+                        color: "#321B3F"
+                    }}>
                         {(isSignUp) ? "Sign-Up to FlowDesk!" : "Welcome back!"}
                     </Typography>
 
-                    <Typography color="#713B83" mt={1}>
+                    <Typography
+                        sx={{
+                            color: "#713B83",
+                            mt: 1,
+                            fontWeight: "bold"
+                        }}
+                    >
                         {(isSignUp) ? "Create Account" : "Sign in to your account"}
                     </Typography>
                 </Box>
@@ -74,6 +90,16 @@ export default function LoginForm() {
                         color: "#D83C9E",
                     },
                 }}>
+                    {(isSignUp) &&
+                        (<TextField
+                            id="full name"
+                            label="Full Name"
+                            value={name}
+                            onChange={(e) => setName(e.target.value)}
+                            type="text"
+                            fullWidth
+                        />)}
+
                     <TextField
                         id="email"
                         label="Email Address"
@@ -91,6 +117,15 @@ export default function LoginForm() {
                         fullWidth
 
                     />
+                    {(isSignUp) &&
+                        (<TextField
+                            id="confirm"
+                            label="Confirm Password"
+                            value={confirmPass}
+                            onChange={(e) => setConfirmPass(e.target.value)}
+                            type="password"
+                            fullWidth
+                        />)}
                 </Box>
                 <Button
                     variant="contained"
@@ -116,7 +151,7 @@ export default function LoginForm() {
 
                 <Box sx={{ textAlign: "center", mt: 3 }}>
                     <Typography variant="body2" color="#713B83">
-                        Don't have an account?{" "}
+                        {(isSignUp) ? "Already have an account? " : "Don't have an account? "}
                         <Box
                             component="span"
                             onClick={(e) => setIsSignUp(!isSignUp)}
@@ -130,7 +165,7 @@ export default function LoginForm() {
                                 },
                             }}
                         >
-                            Sign up
+                            {(isSignUp) ? "Login" : "Sign Up"}
                         </Box>
                     </Typography>
                 </Box>
