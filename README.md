@@ -67,3 +67,24 @@ Make sure you have the following installed:
 
    ```bash
    git clone <repository-url>
+
+2. Navigate to the project directory:
+
+ ```bash
+   cd <project-directory>
+
+3. Install dependencies:
+
+ ```bash
+   npm install
+
+4. Configure the required Supabase environment variables in a local .env.local file.
+   
+   Do not commit environment files or secret keys to GitHub.
+
+5. Start the development server:
+
+ ```bash
+   npm run dev
+
+6. Open http://localhost:3000 in your browser.
