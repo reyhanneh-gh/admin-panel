@@ -10,7 +10,7 @@
 
 ## Project Status
 
-**Status: In Development**
+🟣 **Status: In Development** 🟣
 
 FlowDesk is being developed incrementally. This README distinguishes between implemented functionality and planned features. 🔜
 
