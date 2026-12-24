@@ -100,7 +100,7 @@ cd admin-panel
 
 This project is part of my ongoing learning journey in software development and AI.
 
-Special thanks to **Parnian Institute** for providing the foundation for my learning in Front-end Development and Artificial Intelligence, and to **Parsa Ghorbanian** for his guidance and contribution to my Front-end development journey.
+Special thanks to [Parnian Institute](https://trainingsitedesign.ir/) for providing the foundation for my learning in Front-end Development and Artificial Intelligence, and to **Parsa Ghorbanian** for his guidance and contribution to my Front-end development an AI journey.
 
 **Developed by:** Reyhaneh Ghalambor  
 **Development Period:** December 2026 – Present
