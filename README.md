@@ -51,6 +51,7 @@ The following capabilities are part of the project roadmap and have not yet been
 
 ---
 
+
 ## Getting Started
 
 ### Prerequisites
@@ -63,28 +64,36 @@ Make sure you have the following installed:
 
 ### Installation
 
-1. Clone the repository:
+1. **Clone the repository:**
 
    ```bash
    git clone <repository-url>
+   ```
 
-2. Navigate to the project directory:
+2. **Navigate to the project directory:**
 
- ```bash
+   ```bash
    cd <project-directory>
+   ```
 
-3. Install dependencies:
+3. **Install dependencies:**
 
- ```bash
+   ```bash
    npm install
+   ```
 
-4. Configure the required Supabase environment variables in a local .env.local file.
-   
+4. **Configure environment variables:**
+
+   Create a `.env.local` file in the project root and add the required Supabase environment variables.
+
    Do not commit environment files or secret keys to GitHub.
 
-5. Start the development server:
+5. **Start the development server:**
 
- ```bash
+   ```bash
    npm run dev
+   ```
 
-6. Open http://localhost:3000 in your browser.
+6. **Open the application:**
+
+   Visit [http://localhost:3000](http://localhost:3000) in your browser.
