@@ -67,14 +67,9 @@ Make sure you have the following installed:
 1. **Clone the repository:**
 
    ```bash
-   git clone <repository-url>
-   ```
+   git clone https://github.com/reyhanneh-gh/admin-panel.git
 
-2. **Navigate to the project directory:**
-
-   ```bash
-   cd <project-directory>
-   ```
+cd admin-panel
 
 3. **Install dependencies:**
 
@@ -97,3 +92,15 @@ Make sure you have the following installed:
 6. **Open the application:**
 
    Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+
+---
+
+## 💜 Acknowledgements
+
+This project is part of my ongoing learning journey in software development and AI.
+
+Special thanks to **Parnian Institute** for providing the foundation for my learning in Front-end Development and Artificial Intelligence, and to **Parsa Ghorbanian** for his guidance and contribution to my Front-end development journey.
+
+**Developed by:** Reyhaneh Ghalambor  
+**Development Period:** December 2026 – Present
